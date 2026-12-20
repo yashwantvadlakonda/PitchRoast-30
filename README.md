@@ -12,7 +12,7 @@ The project demonstrates how a modern real-time full-stack application can combi
 
 ## 🚀 Live Application
 
-- **Frontend (Vercel):** `https://pitchroast30.netlify.app/` *(Update after Vercel deploy)*
+- **Frontend (Vercel):** https://pitchroast30.netlify.app
 - **Backend:** Convex Cloud Deployment
 - **GitHub Repository:** https://github.com/yashwantvadlakonda/PitchRoast-30
 
